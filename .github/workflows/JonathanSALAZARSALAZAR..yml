@@ -17,7 +17,7 @@ jobs:
     steps:
       - name: Prueba de mensajes
         run: |
-          echo "¡Hola Jonathan SALAZAR SALAZAR"
+          echo "¡Hola Jonathan SALAZAR SALAZAR! Bienvenido a la automatización con GitHub Actions."
 
       - name: Variables creada en el workflow
         run: |
