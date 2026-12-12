@@ -8,7 +8,7 @@ on:
 
 env:
   CURSO: "Herramientas de Desarrollo"
-  GRUPO: "Grupo 8"
+  GRUPO: "Jonathan SALAZAR SALAZAR"
   MOSTRAR_DESPEDIDA: "true"
 
 jobs:
