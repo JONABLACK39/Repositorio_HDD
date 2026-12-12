@@ -34,7 +34,7 @@ jobs:
       - name: Con Despedida
         if: env.MOSTRAR_DESPEDIDA == 'true'
         run: |
-          echo "Condición verdadera cumplida: ¡Hasta luego Grupo 8, éxito en la sustentación!"
+          echo "Condición verdadera cumplida: ¡Hasta luego Jonathan SALAZAR SALAZAR, éxito en la sustentación!"
 
       - name: Sin despedida
         if: env.MOSTRAR_DESPEDIDA == 'false'
