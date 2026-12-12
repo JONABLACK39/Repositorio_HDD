@@ -1,0 +1,42 @@
+name: Jonathan SALAZAR SALAZAR
+
+on:
+  push:
+    branches:
+      - master
+      - main
+
+env:
+  CURSO: "Herramientas de Desarrollo"
+  GRUPO: "Grupo 8"
+  MOSTRAR_DESPEDIDA: "true"
+
+jobs:
+  ejecucion-proyecto-final:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Prueba de mensajes
+        run: |
+          echo "¡Hola integrantes del Grupo 8! Bienvenidos a la automatización con GitHub Actions."
+
+      - name: Variables creada en el workflow
+        run: |
+          echo "Curso: $CURSO"
+          echo "Equipo de trabajo: $GRUPO"
+          echo "Estado de despedida configurado: $MOSTRAR_DESPEDIDA"
+
+      - name: Variables del entorno del Github Actions
+        run: |
+          echo "Nombre del repositorio (GITHUB_REPOSITORY): $GITHUB_REPOSITORY"
+          echo "Dueño del repositorio (GITHUB_REPOSITORY_OWNER): $GITHUB_REPOSITORY_OWNER"
+          echo "Rama que activó el workflow (GITHUB_REF_NAME): $GITHUB_REF_NAME"
+
+      - name: Con Despedida
+        if: env.MOSTRAR_DESPEDIDA == 'true'
+        run: |
+          echo "Condición verdadera cumplida: ¡Hasta luego Grupo 8, éxito en la sustentación!"
+
+      - name: Sin despedida
+        if: env.MOSTRAR_DESPEDIDA == 'false'
+        run: |
+          echo "Este mensaje nunca debe imprimirse porque la condición es falsa."
